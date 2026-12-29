@@ -4,7 +4,7 @@ Site vitrine statique d’**Escale AI**, une offre d’agents IA pour l’acquis
 
 ## Architecture
 
-- `/` — hub bi-audience : trois parcours (agence, annonceur, infrastructure Hermes), les agents, le modèle de validation, les offres ;
+- `/` — hub bi-audience : écran d’entrée « agence ou annonceur » (redirection vers le bon parcours, choix mémorisé, échappatoire « explorer »), trois parcours, les agents, le modèle de validation, les offres ;
 - `/agences/` — landing agence : capacité de production, multi-comptes, validation par les consultants ;
 - `/annonceurs/` — landing annonceur : internaliser Google Ads et Social Ads sans dépendre d’une agence ;
 - `/hermes/` — offre premium Package Hermes : Hermes Agent installé sur votre infrastructure avec tous les MCP configurés (Google Ads, Meta Ads, GTM, GA4, GSC, Google Workspace, CRM, navigateur), livré en 5 jours ouvrés.
@@ -39,3 +39,4 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 ## Journal
 
 - v6 (2026-12-29) : hub bi-audience, pages `/agences/` et `/hermes/`, Package Hermes avec MCP, images OG, sitemap et robots.
+- v7 (2026-12-29) : écran d’entrée animé agence / annonceur sur la page d’accueil (`localStorage` + `sessionStorage`, `Échap`, ancre directe ignorée, `prefers-reduced-motion`).
