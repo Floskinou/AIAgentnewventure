@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://escaleai.netlify.app/sitemap.xml

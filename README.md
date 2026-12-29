@@ -1,37 +1,41 @@
 # Escale AI
 
-Site vitrine statique d’**Escale AI**, une offre d’agents IA exclusivement dédiée aux agences d’acquisition.
+Site vitrine statique d’**Escale AI**, une offre d’agents IA pour l’acquisition adressée aux **agences** et aux **annonceurs**, avec une offre d’infrastructure **Package Hermes**.
 
-## Positionnement
+## Architecture
 
-Escale AI conçoit et opère des agents spécialisés pour :
+- `/` — hub bi-audience : trois parcours (agence, annonceur, infrastructure Hermes), les agents, le modèle de validation, les offres ;
+- `/agences/` — landing agence : capacité de production, multi-comptes, validation par les consultants ;
+- `/annonceurs/` — landing annonceur : internaliser Google Ads et Social Ads sans dépendre d’une agence ;
+- `/hermes/` — offre premium Package Hermes : Hermes Agent installé sur votre infrastructure avec tous les MCP configurés (Google Ads, Meta Ads, GTM, GA4, GSC, Google Workspace, CRM, navigateur), livré en 5 jours ouvrés.
 
-- Google Ads ;
-- Meta Ads ;
-- Google Tag Manager ;
-- Google Analytics 4 ;
-- Google Search Console ;
-- le reporting multi-comptes et cross-canal.
-
-Les agents contrôlent, analysent et préparent le travail. Les publications, modifications de budget et envois client restent soumis aux permissions et validations définies avec l’agence.
+Les agents couvrent Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Google Search Console et le reporting multi-comptes. Les publications, modifications de budget et envois client restent soumis aux permissions et validations définies avec le client.
 
 ## Prévisualisation locale
 
 ```bash
-python -m http.server 4173
+python3 -m http.server 4173
 ```
 
 Puis ouvrir `http://127.0.0.1:4173/`.
 
 ## Fichiers
 
-- `index.html` — landing principale destinée aux agences d’acquisition ;
-- `annonceurs/index.html` — landing distincte pour les annonceurs qui souhaitent internaliser Google Ads et Social Ads ;
-- `styles.css` — design responsive partagé entre les deux parcours ;
-- `script.js` — navigation mobile et animations accessibles ;
-- `favicon.svg` / `og-image.svg` — sources vectorielles de l’identité Escale AI ;
-- `og-image.png` — image sociale 1200 × 630 utilisée par les métadonnées Open Graph.
+- `index.html` — hub bi-audience ;
+- `agences/index.html` — parcours agence ;
+- `annonceurs/index.html` — parcours annonceur ;
+- `hermes/index.html` — package Hermes (infrastructure + MCP) ;
+- `styles.css` — design responsive partagé (thème noir/lime, composants v6) ;
+- `script.js` — navigation mobile, smooth scroll et année ;
+- `favicon.svg` — identité Escale AI ;
+- `og-image.svg` / `og-image.png` — image sociale du hub (1200 × 630) ;
+- `agences/og-image.png`, `annonceurs/og-image.png`, `hermes/og-image.png` — images sociales par parcours ;
+- `sitemap.xml`, `robots.txt` — indexation.
 
 ## Publication
 
-Le dépôt est la source du site, mais aucun domaine, hébergeur de production, formulaire ou tracking n’est configuré automatiquement. Le CTA utilise le Calendly validé `https://calendly.com/escaleads/30min`.
+Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlify.app/`). Aucun formulaire ni tracking n’est branché : le CTA utilise le Calendly validé `https://calendly.com/escaleads/30min`. Les tarifs affichés sont des cadres indicatifs à valider avant publication.
+
+## Journal
+
+- v6 (2026-12-29) : hub bi-audience, pages `/agences/` et `/hermes/`, Package Hermes avec MCP, images OG, sitemap et robots.
