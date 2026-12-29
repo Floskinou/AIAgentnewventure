@@ -5,7 +5,7 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   if (root) root.EscaleCalc = api;
 })(typeof window !== 'undefined' ? window : globalThis, function () {
-  const MANAGED_FROM = 500;
+  const AUDIT_FROM = 3000;
   const HOURS_PER_FTE_MONTH = (35 * 52) / 12;
 
   const num = (v) => (Number.isFinite(Number(v)) ? Number(v) : 0);
@@ -20,13 +20,12 @@
     const monthly = hoursSaved * hourlyCost;
     const annual = monthly * 12;
     const fte = hoursSaved / HOURS_PER_FTE_MONTH;
-    const netMonthly = monthly - MANAGED_FROM;
     return {
       accounts, hoursPerAccount, hourlyCost, automationRate: automationRate * 100,
       hoursSaved, monthly, annual, fte,
-      netMonthly, netAnnual: netMonthly * 12,
-      roi: MANAGED_FROM ? monthly / MANAGED_FROM : 0,
-      managedFrom: MANAGED_FROM,
+      netYear1: annual - AUDIT_FROM,
+      paybackMonths: monthly > 0 ? AUDIT_FROM / monthly : Infinity,
+      auditFrom: AUDIT_FROM,
     };
   }
 
@@ -44,14 +43,14 @@
     const routineCost = feesSaved + internalHours * hourlyCost;
     const monthly = feesSaved + timeSaved;
     const annual = monthly * 12;
-    const netMonthly = monthly - MANAGED_FROM;
     return {
       spend, feeRate: feeRate * 100, feeShare: feeShare * 100,
       internalHours, hourlyCost, internalAutomation: internalAutomation * 100,
       feesMonthly, feesSaved, hoursSaved, timeSaved, routineCost,
-      monthly, annual, netMonthly, netAnnual: netMonthly * 12,
-      roi: MANAGED_FROM ? monthly / MANAGED_FROM : 0,
-      managedFrom: MANAGED_FROM,
+      monthly, annual,
+      netYear1: annual - AUDIT_FROM,
+      paybackMonths: monthly > 0 ? AUDIT_FROM / monthly : Infinity,
+      auditFrom: AUDIT_FROM,
     };
   }
 
@@ -62,7 +61,7 @@
   const fmtHours = (v) => DEC1.format(v) + ' h';
   const fmtPct = (v) => DEC1.format(v) + ' %';
   const fmtFte = (v) => DEC2.format(v) + ' ETP';
-  const fmtMult = (v) => DEC1.format(v) + '×';
+  const fmtMonths = (v) => DEC1.format(v) + ' mois';
 
   function formatField(input) {
     const v = Number(input.value);
@@ -94,7 +93,8 @@
       setOut('annual', fmtEuro(r.annual));
       setOut('hours', fmtHours(r.hoursSaved));
       setOut('monthly', fmtEuro(r.monthly));
-      setOut('net', (r.netMonthly >= 0 ? '+' : '') + fmtEuro(r.netMonthly) + ' /mois');
+      setOut('net', (r.netYear1 >= 0 ? '+' : '') + fmtEuro(r.netYear1));
+      setOut('payback', Number.isFinite(r.paybackMonths) ? fmtMonths(r.paybackMonths) : '—');
       if (type === 'advertiser') {
         setOut('fees', fmtEuro(r.feesSaved));
         setOut('time', fmtEuro(r.timeSaved));
@@ -118,5 +118,5 @@
     else boot();
   }
 
-  return { agencySavings, advertiserSavings, initCalculator, MANAGED_FROM };
+  return { agencySavings, advertiserSavings, initCalculator, AUDIT_FROM };
 });

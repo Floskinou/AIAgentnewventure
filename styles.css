@@ -184,3 +184,7 @@ body.gate-open{overflow:hidden}
 .calc-net{flex-direction:column;align-items:flex-start;gap:8px}
 .calc-results .button{width:100%}
 }
+
+.offer-links{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:26px}
+.offer-links a{font:600 14px var(--sans);color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:3px}
+.offer-links a:hover{color:#6c8000;border-color:#6c8000}

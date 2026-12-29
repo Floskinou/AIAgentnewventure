@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=8">
+  <link rel="stylesheet" href="../styles.css?v=9">
   <script type="application/ld+json">{
     "@context":"https://schema.org",
     "@type":"Service",
@@ -34,8 +34,7 @@
     "areaServed":"FR",
     "offers":[
       {"@type":"Offer","name":"Cadrage Hermes","price":"0","priceCurrency":"EUR","description":"20 minutes pour vérifier le bon outil, les MCP à brancher et les règles de validation."},
-      {"@type":"Offer","name":"Package Hermes","price":"1500","priceCurrency":"EUR","description":"Installation, MCP configurés et testés, messagerie, documentation et hotline 14 jours. Livré en 5 jours ouvrés."},
-      {"@type":"Offer","name":"Exploitation Hermes","price":"250","priceCurrency":"EUR","description":"VPS européen, mises à jour, supervision, sauvegardes, ajout de MCP et support. Par mois."}
+      {"@type":"Offer","name":"Audit et cadrage","price":"3000","priceCurrency":"EUR","description":"Cartographie des comptes, workflows, tracking, MCP et premier usage Hermes. Déduit du déploiement si on travaille ensemble ensuite."}
     ]
   }</script>
   <script type="application/ld+json">{
@@ -46,7 +45,8 @@
       {"@type":"Question","name":"Quels MCP pouvez-vous configurer ?","acceptedAnswer":{"@type":"Answer","text":"Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Search Console, Google Workspace (Gmail, Drive, Docs, Sheets, Calendar), un CRM (HubSpot, Notion, Airtable, Pipedrive) et un MCP navigateur pour la veille et les vérifications de pages. Un outil absent est intégré sur devis via API ou connecteur sur mesure."}},
       {"@type":"Question","name":"L’agent peut-il dépenser ou modifier seul ?","acceptedAnswer":{"@type":"Answer","text":"Non par défaut. Chaque MCP est limité par des permissions explicites : lecture seule par défaut, écriture outil par outil et action par action, avec validation humaine sur les budgets, campagnes et envois."}},
       {"@type":"Question","name":"Où est hébergé l’agent ?","acceptedAnswer":{"@type":"Answer","text":"Sur votre infrastructure ou sur un VPS européen dédié. Les clés et secrets restent côté serveur, avec sauvegardes, journalisation et un kill switch par agent."}},
-      {"@type":"Question","name":"Combien de temps pour être opérationnel ?","acceptedAnswer":{"@type":"Answer","text":"5 jours ouvrés après le cadrage et la réception des accès : installation, connexion des MCP, tests réels, documentation et prise en main."}}
+      {"@type":"Question","name":"Combien de temps pour être opérationnel ?","acceptedAnswer":{"@type":"Answer","text":"5 jours ouvrés après le cadrage et la réception des accès : installation, connexion des MCP, tests réels, documentation et prise en main."}},
+      {"@type":"Question","name":"Comment est fixé le prix ?","acceptedAnswer":{"@type":"Answer","text":"Le cadrage de 20 minutes est gratuit. L’audit et cadrage est à partir de 3 000 € HT et déduit du déploiement si on travaille ensemble ensuite. Le déploiement (Hermes, agents, MCP) et l’exploitation mensuelle sont chiffrés sur devis après l’audit."}}
     ]
   }</script>
 </head>
@@ -184,15 +184,15 @@
     </section>
 
     <section class="offer section container" id="offre" aria-labelledby="offer-title">
-      <div class="section-heading reveal"><div class="section-index"><span>06</span><p>L’offre Hermes</p></div><div><h2 id="offer-title">Clé en main.<br><em>Livré en 5 jours ouvrés.</em></h2><p>Le package peut être acheté seul ou inclus dans un déploiement Escale AI agence ou annonceur.</p></div></div>
+      <div class="section-heading reveal"><div class="section-index"><span>06</span><p>L’offre Hermes</p></div><div><h2 id="offer-title">Une seule offre.<br><em>Hermes inclus dans le déploiement.</em></h2><p>Le package Hermes n’est plus vendu à part : il fait partie du déploiement, avec les agents et l’exploitation mensuelle.</p></div></div>
       <div class="offer-table reveal">
         <div class="offer-row offer-head"><span>Étape</span><span>Livrable</span><span>Cadre indicatif</span></div>
         <div class="offer-row"><div><small>01</small><h3>Cadrage Hermes</h3></div><p>20 minutes pour vérifier le bon outil, les MCP à brancher, les règles de validation et le budget.</p><strong>Gratuit</strong></div>
-        <div class="offer-row highlight"><div><small>02</small><h3>Package Hermes</h3><em>Recommandé</em></div><p>Installation sur votre infrastructure, MCP configurés et testés, messagerie, documentation et hotline 14 jours.</p><strong>À partir de 1 500 € HT</strong></div>
-        <div class="offer-row"><div><small>03</small><h3>Exploitation Hermes</h3></div><p>VPS européen, mises à jour, supervision, sauvegardes, ajout de MCP et support.</p><strong>À partir de 250 € HT/mois</strong></div>
-        <div class="offer-row"><div><small>04</small><h3>Flotte multi-profils</h3></div><p>Plusieurs agents Hermes par équipe ou par client, cloisonnés, avec supervision centralisée.</p><strong>Sur devis</strong></div>
+        <div class="offer-row"><div><small>02</small><h3>Audit &amp; cadrage</h3></div><p>Cartographie des comptes, workflows, tracking, MCP et premier usage Hermes à déployer. Déduit du déploiement si on travaille ensemble ensuite.</p><strong>À partir de 3 000 € HT</strong></div>
+        <div class="offer-row highlight"><div><small>03</small><h3>Déploiement Hermes + Agents</h3><em>Recommandé</em></div><p>Installation serveur, MCP configurés et testés, messagerie, agents, documentation et hotline 14 jours.</p><strong>Sur devis</strong></div>
+        <div class="offer-row"><div><small>04</small><h3>Exploitation mensuelle</h3></div><p>VPS européen, mises à jour, supervision, sauvegardes, ajout de MCP et support.</p><strong>Sur devis</strong></div>
       </div>
-      <p class="offer-note reveal">Les montants dépendent du nombre de MCP, de comptes et du niveau de service. Les coûts de modèles et d’API restent à votre nom, avec des quotas et alertes configurés. Hébergement sur votre serveur ou sur un VPS européen dédié.</p>
+      <p class="offer-note reveal">Les montants dépendent du nombre de MCP, de comptes et du niveau de service. L’audit est déduit du déploiement si on travaille ensemble ensuite. Les coûts de modèles et d’API restent à votre nom, avec des quotas et alertes configurés. Hébergement sur votre serveur ou sur un VPS européen dédié.</p>
     </section>
 
     <section class="security section" aria-labelledby="security-title">
@@ -215,6 +215,7 @@
         <details><summary>L’agent peut-il dépenser ou modifier seul ?<span>+</span></summary><p>Non par défaut. Chaque MCP est limité par des permissions explicites : lecture seule par défaut, écriture outil par outil et action par action, avec validation humaine sur les budgets, campagnes et envois.</p></details>
         <details><summary>Où est hébergé l’agent ?<span>+</span></summary><p>Sur votre infrastructure ou sur un VPS européen dédié. Les clés et secrets restent côté serveur, avec sauvegardes, journalisation et un kill switch par agent.</p></details>
         <details><summary>Combien de temps pour être opérationnel ?<span>+</span></summary><p>5 jours ouvrés après le cadrage et la réception des accès : installation, connexion des MCP, tests réels, documentation et prise en main.</p></details>
+        <details><summary>Comment est fixé le prix ?<span>+</span></summary><p>Le cadrage de 20 minutes est gratuit. L’audit &amp; cadrage est à partir de 3 000 € HT et déduit du déploiement si on travaille ensemble ensuite. Le déploiement (Hermes, agents, MCP) et l’exploitation mensuelle sont chiffrés sur devis après l’audit, selon le nombre de MCP, de comptes et le niveau de service.</p></details>
         <details><summary>Et si nous voulons arrêter ?<span>+</span></summary><p>Hermes est open source : vous gardez l’installation, les configurations et la documentation. Nous organisons la réversibilité (export des configurations, restitution des accès, arrêt de l’exploitation) selon le contrat.</p></details>
       </div>
     </section>

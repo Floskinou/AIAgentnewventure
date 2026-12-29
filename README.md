@@ -7,7 +7,11 @@ Site vitrine statique d’**Escale AI**, une offre d’agents IA pour l’acquis
 - `/` — hub bi-audience : écran d’entrée « agence ou annonceur » (redirection vers le bon parcours, choix mémorisé, échappatoire « explorer »), trois parcours, les agents, le modèle de validation, les offres ;
 - `/agences/` — landing agence : capacité de production, multi-comptes, validation par les consultants, calculateur d’économies (temps libéré, ETP, net après abonnement) ;
 - `/annonceurs/` — landing annonceur : internaliser Google Ads et Social Ads sans dépendre d’une agence, calculateur d’économies (honoraires repris + temps interne, hors gain de performance) ;
-- `/hermes/` — offre premium Package Hermes : Hermes Agent installé sur votre infrastructure avec tous les MCP configurés (Google Ads, Meta Ads, GTM, GA4, GSC, Google Workspace, CRM, navigateur), livré en 5 jours ouvrés.
+- `/hermes/` — Package Hermes : Hermes Agent installé sur votre infrastructure avec tous les MCP configurés (Google Ads, Meta Ads, GTM, GA4, GSC, Google Workspace, CRM, navigateur), inclus dans le déploiement.
+
+## Offre fusionnée (v9)
+
+Une seule grille pour les agences, les annonceurs et Hermes : 01 Cadrage 20 min (gratuit) → 02 Audit & cadrage (à partir de 3 000 € HT, déduit du déploiement si on travaille ensemble ensuite) → 03 Déploiement Agents + Hermes (sur devis) → 04 Exploitation mensuelle (sur devis). Le package Hermes et les MCP ne sont plus facturés séparément. Tarifs de référence alignés sur les prix publics Kirako (audit IA à partir de 3 000 € HT ; 4 000 € HT à compter du 1er janvier 2027).
 
 Les agents couvrent Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Google Search Console et le reporting multi-comptes. Les publications, modifications de budget et envois client restent soumis aux permissions et validations définies avec le client.
 
@@ -42,3 +46,4 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 - v6 (2026-12-29) : hub bi-audience, pages `/agences/` et `/hermes/`, Package Hermes avec MCP, images OG, sitemap et robots.
 - v7 (2026-12-29) : écran d’entrée animé agence / annonceur sur la page d’accueil (`localStorage` + `sessionStorage`, `Échap`, ancre directe ignorée, `prefers-reduced-motion`).
 - v8 (2026-12-29) : calculateurs d’économies agences et annonceurs (section 06 / 07, calcul local, hypothèses affichées, `calculator.js`).
+- v9 (2026-12-29) : offre fusionnée avec le package Hermes (cadrage gratuit → audit 3 000 € HT → déploiement et exploitation sur devis), calculateurs recalculés sur l'audit (gain net 1re année, délai de récupération).
