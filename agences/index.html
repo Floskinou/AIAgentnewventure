@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=7">
+  <link rel="stylesheet" href="../styles.css?v=8">
   <script type="application/ld+json">{
     "@context":"https://schema.org",
     "@type":"ProfessionalService",
@@ -148,8 +148,50 @@
       </div>
     </section>
 
+    <section class="calc section container" id="calculateur" aria-labelledby="calc-title">
+      <div class="section-heading reveal">
+        <div class="section-index"><span>06</span><p>Calculateur</p></div>
+        <div><h2 id="calc-title">Combien de temps part en routine ?<br><em>Chiffrez votre capacité récupérable.</em></h2><p>Ajustez vos volumes : comptes, heures de production et coût horaire. Le calcul est local, dans votre navigateur, et repose sur des hypothèses que vous contrôlez.</p></div>
+      </div>
+      <div class="calc-shell reveal" data-calc="agency">
+        <div class="calc-inputs">
+          <div class="calc-field">
+            <div class="calc-label"><label for="agency-accounts">Comptes clients</label><output for="agency-accounts" data-value-for="agency-accounts">12</output></div>
+            <input type="range" id="agency-accounts" data-calc-input="accounts" data-format="int" min="1" max="100" step="1" value="12">
+          </div>
+          <div class="calc-field">
+            <div class="calc-label"><label for="agency-hours">Production récurrente par compte et par mois</label><output for="agency-hours" data-value-for="agency-hours">6 h</output></div>
+            <input type="range" id="agency-hours" data-calc-input="hoursPerAccount" data-format="hours" min="1" max="30" step="0.5" value="6">
+          </div>
+          <div class="calc-field">
+            <div class="calc-label"><label for="agency-rate">Coût horaire chargé d’un consultant</label><output for="agency-rate" data-value-for="agency-rate">55 €</output></div>
+            <input type="range" id="agency-rate" data-calc-input="hourlyCost" data-format="euro" min="25" max="150" step="5" value="55">
+          </div>
+          <div class="calc-field">
+            <div class="calc-label"><label for="agency-auto">Part de cette routine automatisable</label><output for="agency-auto" data-value-for="agency-auto">45 %</output></div>
+            <input type="range" id="agency-auto" data-calc-input="automationRate" data-format="pct" min="10" max="70" step="5" value="45">
+          </div>
+          <p class="calc-disclaimer">Hypothèses de travail : reporting, contrôles, exports et monitoring. Le calcul ignore les audits ponctuels et les arbitrages stratégiques.</p>
+          <noscript><p class="calc-disclaimer">Activez JavaScript pour calculer votre estimation.</p></noscript>
+        </div>
+        <div class="calc-results" aria-live="polite">
+          <span class="calc-eyebrow">ÉCONOMIE ANNUELLE ESTIMÉE</span>
+          <strong class="calc-big" data-calc-out="annual">—</strong>
+          <p class="calc-sub" data-calc-out="basis">—</p>
+          <div class="calc-breakdown">
+            <div><span>Heures libérées / mois</span><b data-calc-out="hours">—</b></div>
+            <div><span>Gain mensuel</span><b data-calc-out="monthly">—</b></div>
+            <div><span>Capacité équivalente</span><b data-calc-out="fte">—</b></div>
+          </div>
+          <div class="calc-net"><span>Net après Escale AI Managed<br><small>à partir de 500 € HT/mois</small></span><b data-calc-out="net">—</b></div>
+          <a class="button button-primary" href="https://calendly.com/escaleads/30min" target="_blank" rel="noopener">Valider ce potentiel en 20 min <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <p class="offer-note reveal">Estimation illustrative, sans garantie de résultat : le gain réel dépend de vos workflows, de vos accès et du périmètre du pilote. L’abonnement Escale AI Managed est indiqué à partir de 500 € HT/mois.</p>
+    </section>
+
     <section class="offer section container" id="offre" aria-labelledby="offer-title">
-      <div class="section-heading reveal"><div class="section-index"><span>06</span><p>L’offre agence</p></div><div><h2 id="offer-title">Un premier workflow rentable.<br><em>Puis une control tower.</em></h2><p>Le pilote doit prouver un gain de capacité ou de qualité avant tout déploiement plus large.</p></div></div>
+      <div class="section-heading reveal"><div class="section-index"><span>07</span><p>L’offre agence</p></div><div><h2 id="offer-title">Un premier workflow rentable.<br><em>Puis une control tower.</em></h2><p>Le pilote doit prouver un gain de capacité ou de qualité avant tout déploiement plus large.</p></div></div>
       <div class="offer-table reveal">
         <div class="offer-row offer-head"><span>Étape</span><span>Livrable</span><span>Cadre indicatif</span></div>
         <div class="offer-row"><div><small>01</small><h3>Audit de production</h3></div><p>Cartographie de la stack, des workflows et du premier agent à déployer.</p><strong>À partir de 1 200 € HT</strong></div>
@@ -169,7 +211,7 @@
 
     <section class="security section" id="securite" aria-labelledby="security-title">
       <div class="container security-layout">
-        <div class="security-copy reveal"><div class="section-index light"><span>07</span><p>Conçu pour l’agence</p></div><h2 id="security-title">Vos accès clients.<br><em>Votre responsabilité.</em></h2><p>Chaque déploiement est conçu pour conserver les clés et secrets côté serveur, limiter les accès par client, plateforme et action, et laisser votre équipe décisionnaire sur les budgets, publications et communications.</p><a class="button button-light" href="https://calendly.com/escaleads/30min" target="_blank" rel="noopener">Étudier mon workflow <span aria-hidden="true">↗</span></a></div>
+        <div class="security-copy reveal"><div class="section-index light"><span>08</span><p>Conçu pour l’agence</p></div><h2 id="security-title">Vos accès clients.<br><em>Votre responsabilité.</em></h2><p>Chaque déploiement est conçu pour conserver les clés et secrets côté serveur, limiter les accès par client, plateforme et action, et laisser votre équipe décisionnaire sur les budgets, publications et communications.</p><a class="button button-light" href="https://calendly.com/escaleads/30min" target="_blank" rel="noopener">Étudier mon workflow <span aria-hidden="true">↗</span></a></div>
         <div class="security-stack reveal">
           <div><span>01</span><h3>Séparation client</h3><p>Architecture prévue pour isoler données, accès, quotas et journaux par environnement.</p></div>
           <div><span>02</span><h3>Permissions minimales</h3><p>Lecture seule par défaut ; écriture activée uniquement au cas par cas.</p></div>
@@ -180,7 +222,7 @@
     </section>
 
     <section class="faq section container" aria-labelledby="faq-title">
-      <div class="section-heading reveal"><div class="section-index"><span>08</span><p>Questions agences</p></div><div><h2 id="faq-title">Avant de connecter un compte.</h2></div></div>
+      <div class="section-heading reveal"><div class="section-index"><span>09</span><p>Questions agences</p></div><div><h2 id="faq-title">Avant de connecter un compte.</h2></div></div>
       <div class="faq-list reveal">
         <details><summary>Est-ce un nouvel outil de reporting ?<span>+</span></summary><p>Non. Escale AI peut alimenter vos livrables existants, mais va plus loin : contrôle des données, diagnostic, recommandation et préparation des actions. L’objectif est d’orchestrer votre stack, pas d’ajouter un dashboard de plus.</p></details>
         <details><summary>L’agent peut-il modifier Google Ads ou Meta Ads ?<span>+</span></summary><p>L’agent analyse, recommande et prépare les changements en brouillon. Toute modification de budget, campagne, annonce ou ciblage reste soumise à validation humaine et est exécutée selon le circuit défini avec l’agence.</p></details>
@@ -201,6 +243,7 @@
     <div class="container footer-main"><a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><path d="M4 27 18 5l14 22h-7l-7-11-7 11H4Zm10 4h18v-5H17l-3 5Z"/></svg><span>Escale <strong>AI</strong></span></a><p>Agents IA pour agences et annonceurs. Infrastructure Hermes avec MCP configurés.</p><div><a href="./">Agences</a><a href="../annonceurs/">Annonceurs</a><a href="../hermes/">Package Hermes</a><a href="../#offres">Offres</a></div></div>
     <div class="container footer-bottom"><span>© <span id="year"></span> Escale AI</span><span>Google Ads, Google Tag Manager, Google Analytics et Search Console sont des marques de Google LLC. Meta est une marque de Meta Platforms, Inc. Hermes Agent est un projet open source de Nous Research.</span><a href="https://calendly.com/escaleads/30min" target="_blank" rel="noopener">Nous contacter ↗</a></div>
   </footer>
+  <script src="../calculator.js?v=1"></script>
   <script src="../script.js?v=4"></script>
 </body>
 </html>
