@@ -30,6 +30,7 @@ Puis ouvrir `http://127.0.0.1:4173/`.
 - `annonceurs/index.html` — parcours annonceur ;
 - `hermes/index.html` — package Hermes (infrastructure + MCP) ;
 - `styles.css` — design responsive partagé (thème noir/lime, composants v6) ;
+- `assets/logos/` — logos Claude (Anthropic), ChatGPT (OpenAI) et Mistral AI utilisés dans la section « Compatibilité abonnements » sous le hero (accueil et page Hermes) ;
 - `calculator.js` — fonctions pures `agencySavings` / `advertiserSavings` (testables sous Node) et rendu DOM des deux calculateurs ;
 - `script.js` — navigation mobile, smooth scroll, année et écran d’entrée agence / annonceur ;
 - `favicon.svg` — identité Escale AI ;
@@ -47,3 +48,4 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 - v7 (2026-12-29) : écran d’entrée animé agence / annonceur sur la page d’accueil (`localStorage` + `sessionStorage`, `Échap`, ancre directe ignorée, `prefers-reduced-motion`).
 - v8 (2026-12-29) : calculateurs d’économies agences et annonceurs (section 06 / 07, calcul local, hypothèses affichées, `calculator.js`).
 - v9 (2026-12-29) : offre fusionnée avec le package Hermes (cadrage gratuit → audit 3 000 € HT → déploiement et exploitation sur devis), calculateurs recalculés sur l'audit (gain net 1re année, délai de récupération).
+- v10 (2026-12-29) : section « Fonctionne avec vos abonnements » sous le hero (accueil + Hermes) avec logos Claude, ChatGPT, Mistral ; compatibilité vérifiée dans Hermes Agent (ChatGPT/Codex OAuth ; Claude Max + crédits d’usage via OAuth/Claude Code ; Mistral par clé API, pas d’OAuth natif).

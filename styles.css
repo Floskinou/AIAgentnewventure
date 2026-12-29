@@ -188,3 +188,29 @@ body.gate-open{overflow:hidden}
 .offer-links{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:26px}
 .offer-links a{font:600 14px var(--sans);color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:3px}
 .offer-links a:hover{color:#6c8000;border-color:#6c8000}
+
+/* ——— Abonnements IA compatibles ——— */
+.subs{background:var(--bg);color:#f7f8f8;border-top:1px solid rgba(255,255,255,.07);padding:58px 0 44px}
+.subs-inner{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center}
+.subs .eyebrow{margin-bottom:16px}
+.subs h2{font:500 clamp(28px,2.7vw,38px)/1.1 var(--display);letter-spacing:-.04em;margin:0 0 12px;color:#fff}
+.subs h2 em{font-style:normal;color:var(--accent)}
+.subs-lead{color:#8e959e;font-size:15px;margin:0;max-width:430px}
+.subs-logos{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sub-logo{display:flex;flex-direction:column;gap:14px;padding:20px 18px;border:1px solid var(--dark-line);background:rgba(255,255,255,.02);border-radius:4px}
+.sub-logo-head{display:flex;align-items:center;gap:12px}
+.sub-logo-mark{width:40px;height:40px;flex:none;display:grid;place-items:center;border:1px solid rgba(255,255,255,.12);border-radius:6px;background:rgba(255,255,255,.04)}
+.sub-logo-mark img{width:24px;height:24px;display:block}
+.sub-logo strong{display:block;font:500 17px var(--display);letter-spacing:-.02em;color:#fff}
+.sub-logo small{display:block;font:9px var(--mono);letter-spacing:.07em;color:#8a919b;margin-top:3px}
+.sub-logo p{margin:0;font-size:12px;line-height:1.5;color:#8c939d}
+.subs-note-wrap{margin-top:26px}
+.subs-note{font-size:11px;line-height:1.6;color:#69707a;margin:0;border-top:1px solid rgba(255,255,255,.07);padding-top:16px}
+@media(max-width:900px){
+.subs-inner{grid-template-columns:1fr;gap:28px}
+.subs-lead{max-width:none}
+}
+@media(max-width:620px){
+.subs{padding:44px 0 36px}
+.subs-logos{grid-template-columns:1fr}
+}
