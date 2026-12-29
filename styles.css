@@ -214,3 +214,19 @@ body.gate-open{overflow:hidden}
 .subs{padding:44px 0 36px}
 .subs-logos{grid-template-columns:1fr}
 }
+
+/* ——— Stack : logos des expertises ——— */
+.stack-logos{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;align-items:center;gap:26px;flex:1;flex-wrap:wrap}
+.stack-logos li{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.stack-logos img{width:22px;height:22px;display:block;flex:none}
+.stack-logos b{font-family:var(--display);font-size:13px;font-weight:500;color:#b9bfc7;white-space:nowrap}
+.stack-logos li.stack-text{padding-left:2px}
+.stack-logos li.stack-text b{color:#8c929a}
+@media(max-width:900px){
+.stack-logos{width:100%;gap:16px 24px;justify-content:flex-start}
+}
+@media(max-width:620px){
+.stack-logos{gap:14px 20px}
+.stack-logos img{width:20px;height:20px}
+.stack-logos b{font-size:12px}
+}
