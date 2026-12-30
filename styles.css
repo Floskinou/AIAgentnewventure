@@ -227,6 +227,7 @@ img{max-width:100%}
 
 /* Parcours */
 .path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.path-grid-2{grid-template-columns:repeat(2,1fr)}
 .path-card{display:flex;flex-direction:column;padding:28px 26px;background:#fff;border:1px solid var(--line);border-radius:18px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
 .path-card:hover{transform:translateY(-3px);border-color:#D3DEFF;box-shadow:0 24px 50px -30px rgba(37,99,235,.38)}
 .path-top{display:flex;justify-content:space-between;align-items:center;font:500 10.5px var(--mono);letter-spacing:.08em;color:var(--muted-2);margin-bottom:26px}
@@ -238,6 +239,7 @@ img{max-width:100%}
 .path-card li:before{content:'✓';position:absolute;left:0;color:var(--accent);font-size:12px;font-weight:600}
 .path-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:16px;font:500 11px var(--mono);color:var(--muted-2);flex-wrap:wrap}
 .path-foot a{color:var(--accent);font:500 13.5px var(--sans)}
+.path-foot-links{display:inline-flex;align-items:center;gap:16px;flex-wrap:wrap}
 .path-foot a:hover{text-decoration:underline}
 .path-card-dark{background:var(--navy);border-color:var(--navy);color:#E5EAF2}
 .path-card-dark .path-top{color:#8B97A8}
