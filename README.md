@@ -1,6 +1,6 @@
 # Escale AI
 
-Site vitrine statique d’**Escale AI**, une offre d’agents IA pour l’acquisition adressée aux **agences** et aux **annonceurs**, avec une offre d’infrastructure **Package Hermes**.
+Site vitrine statique d’**Escale AI**, une offre d’agents IA pour l’acquisition adressée aux **agences** et aux **annonceurs**, avec une offre d’infrastructure **Package Hermes**. Design v12 (inspiré d’Adchestra) : fond blanc, accent bleu #2563EB, typographie Geist / Geist Mono, cartes arrondies, bande CTA sombre et animations (démo de conversation animée, étapes interactives, révélations au scroll).
 
 ## Architecture
 
@@ -50,3 +50,4 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 - v9 (2026-12-29) : offre fusionnée avec le package Hermes (cadrage gratuit → audit 3 000 € HT → déploiement et exploitation sur devis), calculateurs recalculés sur l'audit (gain net 1re année, délai de récupération).
 - v10 (2026-12-29) : section « Fonctionne avec vos abonnements » sous le hero (accueil + Hermes) avec logos Claude, ChatGPT, Mistral ; compatibilité vérifiée dans Hermes Agent (ChatGPT/Codex OAuth ; Claude Max + crédits d’usage via OAuth/Claude Code ; Mistral par clé API, pas d’OAuth natif).
 - v11 (2026-12-29) : logos des cinq expertises (Google Ads, Meta Ads, GTM, GA4, Search Console) dans le bandeau stack des 4 pages.
+- v12 (2026-12-29) : refonte visuelle type Adchestra (blanc/bleu/Geist, cartes douces) sur les 4 pages ; accueil réécrit (hero centré avec logos inline, démo de chat animée « Hermes · revue acquisition », cartes Analyser/Planifier/Automatiser, étapes de déploiement interactives, bandeau CTA sombre) ; animations reveal au scroll, header au scroll, FAQ animée ; images OG régénérées en thème clair ; écran d’entrée et calculateurs restylés en clair.
