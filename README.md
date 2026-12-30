@@ -11,7 +11,7 @@ Site vitrine statique d’**AutopilAds**, une offre d’agents IA pour l’acqui
 
 ## Offre fusionnée (v9)
 
-Une seule grille pour les agences, les annonceurs et Hermes : 01 Cadrage 20 min (gratuit) → 02 Audit & cadrage (à partir de 990 € HT, déduit du déploiement si on travaille ensemble ensuite) → 03 Déploiement Agents + Hermes (sur devis) → 04 Exploitation mensuelle (sur devis). Le package Hermes et les MCP ne sont plus facturés séparément. Prix d’appel AutopilAds : audit à 990 € HT (l’audit public Kirako reste à partir de 3 000 € HT ; 4 000 € HT à compter du 1er janvier 2027).
+Une seule grille pour les agences, les annonceurs et Hermes : 01 Cadrage 30 min (gratuit) → 02 Audit & cadrage (à partir de 990 € HT, déduit du déploiement si on travaille ensemble ensuite) → 03 Déploiement Agents + Hermes (sur devis) → 04 Exploitation mensuelle (sur devis). Le package Hermes et les MCP ne sont plus facturés séparément. Prix d’appel AutopilAds : audit à 990 € HT (l’audit public Kirako reste à partir de 3 000 € HT ; 4 000 € HT à compter du 1er janvier 2027).
 
 Les agents couvrent Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Google Search Console et le reporting multi-comptes. Les publications, modifications de budget et envois client restent soumis aux permissions et validations définies avec le client.
 
@@ -59,3 +59,4 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 - v17 (2026-12-29) : section parcours — agence et annonceur regroupés dans une seule carte « Hermes auto-hébergé sur le VPS de l’agence ou de l’annonceur » (liens vers les deux parcours), en face de la carte « Hermes géré par AutopilAds sur son VPS propre » ; grille 2 colonnes `.path-grid-2`, `styles.css?v=15`.
 - v18 (2026-12-29) : section Abonnements — ajout du groupe « Ou avec vos clés API » avec OpenRouter (OPENROUTER_API_KEY) et NVIDIA NIM (NVIDIA_API_KEY, build.nvidia.com) et leurs logos (accueil + page Hermes) ; `styles.css?v=16`.
 - v19 (2026-12-29) : changement de nom de marque — « Escale AI » devient « AutopilAds » sur les 4 pages, les métadonnées/JSON-LD, les images OG, le wordmark (Autopil/Ads), le favicon (bleu #2563EB) et la documentation ; URLs et « Escale Ads » inchangés.
+- v20 (2026-12-29) : le cadrage gratuit passe de 20 à 30 minutes (accueil, agences, annonceurs, hermes — textes, FAQ, JSON-LD, étapes, CTA) ; le lien Calendly `calendly.com/escaleads/30min` était déjà à 30 min.
