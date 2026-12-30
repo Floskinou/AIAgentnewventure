@@ -5,7 +5,7 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   if (root) root.EscaleCalc = api;
 })(typeof window !== 'undefined' ? window : globalThis, function () {
-  const AUDIT_FROM = 3000;
+  const AUDIT_FROM = 990;
   const HOURS_PER_FTE_MONTH = (35 * 52) / 12;
 
   const num = (v) => (Number.isFinite(Number(v)) ? Number(v) : 0);

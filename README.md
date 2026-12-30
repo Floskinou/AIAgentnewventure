@@ -11,7 +11,7 @@ Site vitrine statique d’**Escale AI**, une offre d’agents IA pour l’acquis
 
 ## Offre fusionnée (v9)
 
-Une seule grille pour les agences, les annonceurs et Hermes : 01 Cadrage 20 min (gratuit) → 02 Audit & cadrage (à partir de 3 000 € HT, déduit du déploiement si on travaille ensemble ensuite) → 03 Déploiement Agents + Hermes (sur devis) → 04 Exploitation mensuelle (sur devis). Le package Hermes et les MCP ne sont plus facturés séparément. Tarifs de référence alignés sur les prix publics Kirako (audit IA à partir de 3 000 € HT ; 4 000 € HT à compter du 1er janvier 2027).
+Une seule grille pour les agences, les annonceurs et Hermes : 01 Cadrage 20 min (gratuit) → 02 Audit & cadrage (à partir de 990 € HT, déduit du déploiement si on travaille ensemble ensuite) → 03 Déploiement Agents + Hermes (sur devis) → 04 Exploitation mensuelle (sur devis). Le package Hermes et les MCP ne sont plus facturés séparément. Prix d’appel Escale : audit à 990 € HT (l’audit public Kirako reste à partir de 3 000 € HT ; 4 000 € HT à compter du 1er janvier 2027).
 
 Les agents couvrent Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Google Search Console et le reporting multi-comptes. Les publications, modifications de budget et envois client restent soumis aux permissions et validations définies avec le client.
 
@@ -47,10 +47,11 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 - v6 (2026-12-29) : hub bi-audience, pages `/agences/` et `/hermes/`, Package Hermes avec MCP, images OG, sitemap et robots.
 - v7 (2026-12-29) : écran d’entrée animé agence / annonceur sur la page d’accueil (`localStorage` + `sessionStorage`, `Échap`, ancre directe ignorée, `prefers-reduced-motion`).
 - v8 (2026-12-29) : calculateurs d’économies agences et annonceurs (section 06 / 07, calcul local, hypothèses affichées, `calculator.js`).
-- v9 (2026-12-29) : offre fusionnée avec le package Hermes (cadrage gratuit → audit 3 000 € HT → déploiement et exploitation sur devis), calculateurs recalculés sur l'audit (gain net 1re année, délai de récupération).
+- v9 (2026-12-29) : offre fusionnée avec le package Hermes (cadrage gratuit → audit 990 € HT → déploiement et exploitation sur devis), calculateurs recalculés sur l'audit (gain net 1re année, délai de récupération).
 - v10 (2026-12-29) : section « Fonctionne avec vos abonnements » sous le hero (accueil + Hermes) avec logos Claude, ChatGPT, Mistral ; compatibilité vérifiée dans Hermes Agent (ChatGPT/Codex OAuth ; Claude Max + crédits d’usage via OAuth/Claude Code ; Mistral par clé API, pas d’OAuth natif).
 - v11 (2026-12-29) : logos des cinq expertises (Google Ads, Meta Ads, GTM, GA4, Search Console) dans le bandeau stack des 4 pages.
 - v12 (2026-12-29) : refonte visuelle type Adchestra (blanc/bleu/Geist, cartes douces) sur les 4 pages ; accueil réécrit (hero centré avec logos inline, démo de chat animée « Hermes · revue acquisition », cartes Analyser/Planifier/Automatiser, étapes de déploiement interactives, bandeau CTA sombre) ; animations reveal au scroll, header au scroll, FAQ animée ; images OG régénérées en thème clair ; écran d’entrée et calculateurs restylés en clair.
 - v12.1 (2026-12-29) : calculateurs — les montants d’économie s’affichent avec un signe moins typographique (−) au lieu du « + » (économie annuelle, gain mensuel, honoraires repris, temps libéré, gain net 1re année) ; `calculator.js?v=4`.
 - v13 (2026-12-29) : accroche hero « Pilotez Google Ads et Meta Ads avec Hermes Agent — en utilisant vos abonnements Claude, ChatGPT ou Mistral » (logos inline conservés), title/description/OG alignés, styles.css?v=13.
 - v14 (2026-12-29) : logo Hermes Agent (`assets/logos/hermes.png`) dans l’en-tête de la fenêtre de chat animée à la place du logo Claude ; `styles.css?v=14`.
+- v15 (2026-12-29) : prix de l’audit & cadrage passé de 3 000 € HT à 990 € HT (pages, offre, FAQ, JSON-LD hermes price 990, calculateurs AUDIT_FROM=990 et libellés, OG agences, `calculator.js?v=5`).
