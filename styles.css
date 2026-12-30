@@ -222,6 +222,8 @@ img{max-width:100%}
 .sub-logo small{display:block;font:500 9.5px var(--mono);letter-spacing:.08em;color:var(--muted-2);margin-top:3px}
 .sub-logo p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.55}
 .subs-lead{color:var(--muted);font-size:15px;margin:0;max-width:430px}
+.subs-api-label{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);text-align:center;margin:36px 0 14px}
+.subs-logos-2{grid-template-columns:repeat(2,1fr);max-width:688px}
 .subs-note{font-size:12px;line-height:1.65;color:var(--muted-2);margin:26px auto 0;max-width:900px;text-align:center}
 .subs-note-wrap{margin-top:0}
 

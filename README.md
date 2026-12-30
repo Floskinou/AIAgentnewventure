@@ -30,7 +30,7 @@ Puis ouvrir `http://127.0.0.1:4173/`.
 - `annonceurs/index.html` — parcours annonceur ;
 - `hermes/index.html` — package Hermes (infrastructure + MCP) ;
 - `styles.css` — design responsive partagé (thème noir/lime, composants v6) ;
-- `assets/logos/` — logos Claude (Anthropic), ChatGPT (OpenAI), Mistral AI, Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Search Console, et `hermes.png` (logo Hermes Agent, en-tête de la démo de chat animée) ;
+- `assets/logos/` — logos Claude (Anthropic), ChatGPT (OpenAI), Mistral AI, OpenRouter, NVIDIA NIM, Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Search Console, et `hermes.png` (logo Hermes Agent) ;
 - `calculator.js` — fonctions pures `agencySavings` / `advertiserSavings` (testables sous Node) et rendu DOM des deux calculateurs ;
 - `script.js` — navigation mobile, smooth scroll, année et écran d’entrée agence / annonceur ;
 - `favicon.svg` — identité Escale AI ;
@@ -57,3 +57,4 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 - v15 (2026-12-29) : prix de l’audit & cadrage passé de 3 000 € HT à 990 € HT (pages, offre, FAQ, JSON-LD hermes price 990, calculateurs AUDIT_FROM=990 et libellés, OG agences, `calculator.js?v=5`).
 - v16 (2026-12-29) : section « parcours » retravaillée autour de l’offre Hermes — auto-hébergé sur le VPS de l’agence ou de l’annonceur, ou géré par Escale AI sur son VPS propre ; textes Hermes/infrastructure harmonisés sur les 4 pages.
 - v17 (2026-12-29) : section parcours — agence et annonceur regroupés dans une seule carte « Hermes auto-hébergé sur le VPS de l’agence ou de l’annonceur » (liens vers les deux parcours), en face de la carte « Hermes géré par Escale AI sur son VPS propre » ; grille 2 colonnes `.path-grid-2`, `styles.css?v=15`.
+- v18 (2026-12-29) : section Abonnements — ajout du groupe « Ou avec vos clés API » avec OpenRouter (OPENROUTER_API_KEY) et NVIDIA NIM (NVIDIA_API_KEY, build.nvidia.com) et leurs logos (accueil + page Hermes) ; `styles.css?v=16`.
