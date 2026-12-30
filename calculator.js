@@ -62,6 +62,13 @@
   const fmtPct = (v) => DEC1.format(v) + ' %';
   const fmtFte = (v) => DEC2.format(v) + ' ETP';
   const fmtMonths = (v) => DEC1.format(v) + ' mois';
+  const MINUS = '\u2212';
+  // Les économies s'affichent avec un signe moins (montant soustrait), jamais avec un '+'.
+  const fmtSaving = (v) => {
+    const n = Math.round(v);
+    if (n === 0) return fmtEuro(0);
+    return MINUS + fmtEuro(Math.abs(n));
+  };
 
   function formatField(input) {
     const v = Number(input.value);
@@ -90,14 +97,14 @@
         if (badge) badge.textContent = formatField(input);
       });
       const r = typeCalc(values);
-      setOut('annual', fmtEuro(r.annual));
+      setOut('annual', fmtSaving(r.annual));
       setOut('hours', fmtHours(r.hoursSaved));
-      setOut('monthly', fmtEuro(r.monthly));
-      setOut('net', (r.netYear1 >= 0 ? '+' : '') + fmtEuro(r.netYear1));
+      setOut('monthly', fmtSaving(r.monthly));
+      setOut('net', fmtSaving(r.netYear1));
       setOut('payback', Number.isFinite(r.paybackMonths) ? fmtMonths(r.paybackMonths) : '—');
       if (type === 'advertiser') {
-        setOut('fees', fmtEuro(r.feesSaved));
-        setOut('time', fmtEuro(r.timeSaved));
+        setOut('fees', fmtSaving(r.feesSaved));
+        setOut('time', fmtSaving(r.timeSaved));
         setOut('routine', fmtEuro(r.routineCost));
         setOut('basis', fmtEuro(r.feesMonthly) + ' d’honoraires mensuels dont ' + fmtPct(r.feeShare) +
           ' repris, et ' + fmtHours(r.internalHours) + ' internes dont ' + fmtPct(r.internalAutomation) + ' automatisables.');
