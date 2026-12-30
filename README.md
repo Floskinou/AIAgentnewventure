@@ -55,3 +55,4 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 - v13 (2026-12-29) : accroche hero « Pilotez Google Ads et Meta Ads avec Hermes Agent — en utilisant vos abonnements Claude, ChatGPT ou Mistral » (logos inline conservés), title/description/OG alignés, styles.css?v=13.
 - v14 (2026-12-29) : logo Hermes Agent (`assets/logos/hermes.png`) dans l’en-tête de la fenêtre de chat animée à la place du logo Claude ; `styles.css?v=14`.
 - v15 (2026-12-29) : prix de l’audit & cadrage passé de 3 000 € HT à 990 € HT (pages, offre, FAQ, JSON-LD hermes price 990, calculateurs AUDIT_FROM=990 et libellés, OG agences, `calculator.js?v=5`).
+- v16 (2026-12-29) : section « parcours » retravaillée autour de l’offre Hermes — auto-hébergé sur le VPS de l’agence ou de l’annonceur, ou géré par Escale AI sur son VPS propre ; textes Hermes/infrastructure harmonisés sur les 4 pages.
