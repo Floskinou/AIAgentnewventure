@@ -1,6 +1,6 @@
-# Escale AI
+# AutopilAds
 
-Site vitrine statique d’**Escale AI**, une offre d’agents IA pour l’acquisition adressée aux **agences** et aux **annonceurs**, avec une offre d’infrastructure **Package Hermes**. Design v12 (inspiré d’Adchestra) : fond blanc, accent bleu #2563EB, typographie Geist / Geist Mono, cartes arrondies, bande CTA sombre et animations (démo de conversation animée, étapes interactives, révélations au scroll).
+Site vitrine statique d’**AutopilAds**, une offre d’agents IA pour l’acquisition adressée aux **agences** et aux **annonceurs**, avec une offre d’infrastructure **Package Hermes**. Design v12 (inspiré d’Adchestra) : fond blanc, accent bleu #2563EB, typographie Geist / Geist Mono, cartes arrondies, bande CTA sombre et animations (démo de conversation animée, étapes interactives, révélations au scroll).
 
 ## Architecture
 
@@ -11,7 +11,7 @@ Site vitrine statique d’**Escale AI**, une offre d’agents IA pour l’acquis
 
 ## Offre fusionnée (v9)
 
-Une seule grille pour les agences, les annonceurs et Hermes : 01 Cadrage 20 min (gratuit) → 02 Audit & cadrage (à partir de 990 € HT, déduit du déploiement si on travaille ensemble ensuite) → 03 Déploiement Agents + Hermes (sur devis) → 04 Exploitation mensuelle (sur devis). Le package Hermes et les MCP ne sont plus facturés séparément. Prix d’appel Escale : audit à 990 € HT (l’audit public Kirako reste à partir de 3 000 € HT ; 4 000 € HT à compter du 1er janvier 2027).
+Une seule grille pour les agences, les annonceurs et Hermes : 01 Cadrage 20 min (gratuit) → 02 Audit & cadrage (à partir de 990 € HT, déduit du déploiement si on travaille ensemble ensuite) → 03 Déploiement Agents + Hermes (sur devis) → 04 Exploitation mensuelle (sur devis). Le package Hermes et les MCP ne sont plus facturés séparément. Prix d’appel AutopilAds : audit à 990 € HT (l’audit public Kirako reste à partir de 3 000 € HT ; 4 000 € HT à compter du 1er janvier 2027).
 
 Les agents couvrent Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Google Search Console et le reporting multi-comptes. Les publications, modifications de budget et envois client restent soumis aux permissions et validations définies avec le client.
 
@@ -33,7 +33,7 @@ Puis ouvrir `http://127.0.0.1:4173/`.
 - `assets/logos/` — logos Claude (Anthropic), ChatGPT (OpenAI), Mistral AI, OpenRouter, NVIDIA NIM, Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Search Console, et `hermes.png` (logo Hermes Agent) ;
 - `calculator.js` — fonctions pures `agencySavings` / `advertiserSavings` (testables sous Node) et rendu DOM des deux calculateurs ;
 - `script.js` — navigation mobile, smooth scroll, année et écran d’entrée agence / annonceur ;
-- `favicon.svg` — identité Escale AI ;
+- `favicon.svg` — identité AutopilAds ;
 - `og-image.svg` / `og-image.png` — image sociale du hub (1200 × 630) ;
 - `agences/og-image.png`, `annonceurs/og-image.png`, `hermes/og-image.png` — images sociales par parcours ;
 - `sitemap.xml`, `robots.txt` — indexation.
@@ -55,6 +55,7 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 - v13 (2026-12-29) : accroche hero « Pilotez Google Ads et Meta Ads avec Hermes Agent — en utilisant vos abonnements Claude, ChatGPT ou Mistral » (logos inline conservés), title/description/OG alignés, styles.css?v=13.
 - v14 (2026-12-29) : logo Hermes Agent (`assets/logos/hermes.png`) dans l’en-tête de la fenêtre de chat animée à la place du logo Claude ; `styles.css?v=14`.
 - v15 (2026-12-29) : prix de l’audit & cadrage passé de 3 000 € HT à 990 € HT (pages, offre, FAQ, JSON-LD hermes price 990, calculateurs AUDIT_FROM=990 et libellés, OG agences, `calculator.js?v=5`).
-- v16 (2026-12-29) : section « parcours » retravaillée autour de l’offre Hermes — auto-hébergé sur le VPS de l’agence ou de l’annonceur, ou géré par Escale AI sur son VPS propre ; textes Hermes/infrastructure harmonisés sur les 4 pages.
-- v17 (2026-12-29) : section parcours — agence et annonceur regroupés dans une seule carte « Hermes auto-hébergé sur le VPS de l’agence ou de l’annonceur » (liens vers les deux parcours), en face de la carte « Hermes géré par Escale AI sur son VPS propre » ; grille 2 colonnes `.path-grid-2`, `styles.css?v=15`.
+- v16 (2026-12-29) : section « parcours » retravaillée autour de l’offre Hermes — auto-hébergé sur le VPS de l’agence ou de l’annonceur, ou géré par AutopilAds sur son VPS propre ; textes Hermes/infrastructure harmonisés sur les 4 pages.
+- v17 (2026-12-29) : section parcours — agence et annonceur regroupés dans une seule carte « Hermes auto-hébergé sur le VPS de l’agence ou de l’annonceur » (liens vers les deux parcours), en face de la carte « Hermes géré par AutopilAds sur son VPS propre » ; grille 2 colonnes `.path-grid-2`, `styles.css?v=15`.
 - v18 (2026-12-29) : section Abonnements — ajout du groupe « Ou avec vos clés API » avec OpenRouter (OPENROUTER_API_KEY) et NVIDIA NIM (NVIDIA_API_KEY, build.nvidia.com) et leurs logos (accueil + page Hermes) ; `styles.css?v=16`.
+- v19 (2026-12-29) : changement de nom de marque — « Escale AI » devient « AutopilAds » sur les 4 pages, les métadonnées/JSON-LD, les images OG, le wordmark (Autopil/Ads), le favicon (bleu #2563EB) et la documentation ; URLs et « Escale Ads » inchangés.

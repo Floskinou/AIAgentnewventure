@@ -1,4 +1,4 @@
-/* Escale AI — calculateurs d'économies (agences & annonceurs)
+/* AutopilAds — calculateurs d'économies (agences & annonceurs)
    Fonctions pures exposées pour les tests, rendu DOM local au navigateur. */
 (function (root, factory) {
   const api = factory();
