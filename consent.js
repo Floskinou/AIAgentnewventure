@@ -6,6 +6,7 @@
   var GA_ID = 'G-4SFKBZC02Z';
   var STORE = 'autopilads-consent';
   var VERSION = 1;
+  var MAX_AGE = 183 * 24 * 3600 * 1000; /* 6 mois (CNIL) */
 
   function readConsent() {
     try {
@@ -13,6 +14,10 @@
       if (!raw) return null;
       var o = JSON.parse(raw);
       if (!o || o.v !== VERSION || typeof o.analytics !== 'boolean') return null;
+      if (!o.ts || Date.now() - o.ts > MAX_AGE) {
+        try { localStorage.removeItem(STORE); } catch (e) {}
+        return null;
+      }
       return o;
     } catch (e) { return null; }
   }
