@@ -63,12 +63,13 @@
   function buildUI() {
     var wrap = document.createElement('div');
     wrap.innerHTML = [
-      '<div class="consent-banner" id="consent-banner" role="region" aria-label="Gestion des cookies" hidden>',
-      '  <div class="consent-card">',
+      '<div class="consent-banner" id="consent-banner" hidden>',
+      '  <div class="consent-overlay" aria-hidden="true"></div>',
+      '  <div class="consent-card" role="dialog" aria-modal="true" aria-labelledby="consent-card-title" aria-describedby="consent-card-desc">',
       '    <div class="consent-copy">',
       '      <p class="consent-eyebrow"><span class="status-dot" aria-hidden="true"></span> Confidentialité · Cookies</p>',
-      '      <p class="consent-title">Vous gardez le contrôle.</p>',
-      '      <p class="consent-text">Google Analytics 4 nous sert uniquement à mesurer l’audience du site — si vous l’acceptez. Aucune publicité, aucun profilage.</p>',
+      '      <p class="consent-title" id="consent-card-title">Vous gardez le contrôle.</p>',
+      '      <p class="consent-text" id="consent-card-desc">Google Analytics 4 nous sert uniquement à mesurer l’audience du site — si vous l’acceptez. Aucune publicité, aucun profilage.</p>',
       '    </div>',
       '    <div class="consent-actions">',
       '      <button type="button" class="button button-primary" data-consent-accept>Tout accepter</button>',
@@ -124,8 +125,16 @@
     if (!banner || readConsent()) return;
     if (document.body.classList.contains('gate-open')) { watchGate(); return; }
     banner.hidden = false;
+    document.body.classList.add('consent-lock');
+    setTimeout(function () {
+      var f = banner.querySelector('[data-consent-accept]');
+      if (f) f.focus({ preventScroll: true });
+    }, 60);
   }
-  function hideBanner() { if (banner) banner.hidden = true; }
+  function hideBanner() {
+    if (banner) banner.hidden = true;
+    if (!modal || modal.hidden) document.body.classList.remove('consent-lock');
+  }
 
   function restoreFocus() {
     if (lastFocus && typeof lastFocus.focus === 'function') {
@@ -177,17 +186,22 @@
   });
 
   document.addEventListener('keydown', function (e) {
-    if (!modal || modal.hidden) return;
-    if (e.key === 'Escape') { e.preventDefault(); closeModal(); return; }
-    if (e.key === 'Tab') {
-      var items = Array.prototype.slice.call(modal.querySelectorAll('button, [href], input:not([disabled])')).filter(function (el) {
-        return el.offsetParent !== null;
-      });
-      if (!items.length) return;
-      var first = items[0], last = items[items.length - 1];
-      if (e.shiftKey && (document.activeElement === first || !modal.contains(document.activeElement))) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    var layer = null;
+    if (modal && !modal.hidden) {
+      if (e.key === 'Escape') { e.preventDefault(); closeModal(); return; }
+      layer = modal;
+    } else if (banner && !banner.hidden) {
+      if (e.key === 'Escape') { e.preventDefault(); return; }
+      layer = banner;
     }
+    if (!layer || e.key !== 'Tab') return;
+    var items = Array.prototype.slice.call(layer.querySelectorAll('button, [href], input:not([disabled])')).filter(function (el) {
+      return el.offsetParent !== null;
+    });
+    if (!items.length) return;
+    var first = items[0], last = items[items.length - 1];
+    if (e.shiftKey && (document.activeElement === first || !layer.contains(document.activeElement))) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   });
 
   function init() {

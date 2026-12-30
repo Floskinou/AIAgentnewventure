@@ -610,20 +610,21 @@ html{scroll-behavior:auto}
 }
 
 /* ---------- Consentement cookies (façon Tarte au citron) ---------- */
-.consent-banner{position:fixed;left:0;right:0;bottom:0;z-index:140;padding:14px clamp(14px,3vw,28px) calc(14px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;pointer-events:none}
+.consent-banner{position:fixed;inset:0;z-index:140;display:flex;align-items:center;justify-content:center;padding:20px}
 .consent-banner[hidden]{display:none}
-.consent-card{pointer-events:auto;width:min(var(--max),100%);background:rgba(255,255,255,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 70px -32px rgba(11,18,32,.45);padding:18px 20px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;animation:consentIn .45s cubic-bezier(.2,.7,.2,1) both}
-.consent-copy{flex:1 1 340px;min-width:0}
-.consent-eyebrow{display:inline-flex;align-items:center;gap:7px;margin:0 0 7px;font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2)}
-.consent-title{font:600 17px/1.2 var(--display);letter-spacing:-.02em;color:var(--ink);margin:0 0 5px}
-.consent-text{font-size:13px;line-height:1.55;color:var(--muted);margin:0;max-width:620px}
-.consent-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.consent-actions .button{min-height:40px;padding:0 16px;font-size:13.5px;border-radius:9px;white-space:nowrap}
-.consent-more{background:none;border:0;padding:8px 4px;font:500 13.5px var(--sans);color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.consent-card{position:relative;width:min(460px,100%);max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 40px 90px -30px rgba(11,18,32,.55);padding:28px;animation:consentIn .35s cubic-bezier(.2,.7,.2,1) both}
+.consent-copy{min-width:0}
+.consent-eyebrow{display:inline-flex;align-items:center;gap:7px;margin:0 0 10px;font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2)}
+.consent-title{font:600 24px/1.15 var(--display);letter-spacing:-.03em;color:var(--ink);margin:0 0 10px}
+.consent-text{font-size:13.5px;line-height:1.65;color:var(--muted);margin:0 0 22px}
+.consent-actions{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.consent-actions .button{min-height:44px;padding:0 18px;font-size:14px;border-radius:10px;white-space:nowrap;width:100%}
+.consent-more{background:none;border:0;padding:6px 4px;font:500 13.5px var(--sans);color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-align:center;align-self:center}
+.consent-more:hover{color:var(--accent-hover)}
 .consent-more:hover{color:var(--accent-hover)}
 .consent-modal{position:fixed;inset:0;z-index:160;display:flex;align-items:center;justify-content:center;padding:20px}
 .consent-modal[hidden]{display:none}
-.consent-overlay{position:absolute;inset:0;background:rgba(11,18,32,.48);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.consent-overlay{position:absolute;inset:0;background:rgba(11,18,32,.42);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
 .consent-panel{position:relative;width:min(600px,100%);max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 40px 90px -30px rgba(11,18,32,.55);padding:30px;animation:consentIn .35s cubic-bezier(.2,.7,.2,1) both}
 .consent-panel .eyebrow{margin-bottom:12px}
 .consent-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--muted);font:500 14px var(--sans);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:border-color .2s ease,color .2s ease}
@@ -651,13 +652,12 @@ html{scroll-behavior:auto}
 .consent-note a{color:var(--accent)}
 .footer-cookie{background:none;border:0;padding:0;font:inherit;color:var(--accent);cursor:pointer}
 .footer-cookie:hover{text-decoration:underline}
-body.consent-modal-open{overflow:hidden}
+body.consent-modal-open,body.consent-lock{overflow:hidden}
 @keyframes consentIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){
-  .consent-card{padding:16px;gap:14px;border-radius:16px}
-  .consent-actions{width:100%}
-  .consent-actions .button{flex:1 1 100%}
-  .consent-more{flex:1 1 auto;text-align:center;padding:6px 4px}
+  .consent-banner{padding:14px}
+  .consent-card{padding:24px 20px;border-radius:18px}
+  .consent-title{font-size:21px}
   .consent-panel{padding:24px 18px;border-radius:16px}
   .consent-panel h2{font-size:22px}
   .consent-refuse{margin-left:0}
