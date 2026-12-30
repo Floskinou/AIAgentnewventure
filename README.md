@@ -30,7 +30,7 @@ Puis ouvrir `http://127.0.0.1:4173/`.
 - `annonceurs/index.html` — parcours annonceur ;
 - `hermes/index.html` — package Hermes (infrastructure + MCP) ;
 - `styles.css` — design responsive partagé (thème noir/lime, composants v6) ;
-- `assets/logos/` — logos Claude (Anthropic), ChatGPT (OpenAI) et Mistral AI (section « Compatibilité abonnements ») et logos Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Search Console (bandeau « Une stack, cinq expertises ») ;
+- `assets/logos/` — logos Claude (Anthropic), ChatGPT (OpenAI), Mistral AI, Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Search Console, et `hermes.png` (logo Hermes Agent, en-tête de la démo de chat animée) ;
 - `calculator.js` — fonctions pures `agencySavings` / `advertiserSavings` (testables sous Node) et rendu DOM des deux calculateurs ;
 - `script.js` — navigation mobile, smooth scroll, année et écran d’entrée agence / annonceur ;
 - `favicon.svg` — identité Escale AI ;
@@ -53,3 +53,4 @@ Le dépôt est la source du site déployé sur Netlify (`https://escaleai.netlif
 - v12 (2026-12-29) : refonte visuelle type Adchestra (blanc/bleu/Geist, cartes douces) sur les 4 pages ; accueil réécrit (hero centré avec logos inline, démo de chat animée « Hermes · revue acquisition », cartes Analyser/Planifier/Automatiser, étapes de déploiement interactives, bandeau CTA sombre) ; animations reveal au scroll, header au scroll, FAQ animée ; images OG régénérées en thème clair ; écran d’entrée et calculateurs restylés en clair.
 - v12.1 (2026-12-29) : calculateurs — les montants d’économie s’affichent avec un signe moins typographique (−) au lieu du « + » (économie annuelle, gain mensuel, honoraires repris, temps libéré, gain net 1re année) ; `calculator.js?v=4`.
 - v13 (2026-12-29) : accroche hero « Pilotez Google Ads et Meta Ads avec Hermes Agent — en utilisant vos abonnements Claude, ChatGPT ou Mistral » (logos inline conservés), title/description/OG alignés, styles.css?v=13.
+- v14 (2026-12-29) : logo Hermes Agent (`assets/logos/hermes.png`) dans l’en-tête de la fenêtre de chat animée à la place du logo Claude ; `styles.css?v=14`.

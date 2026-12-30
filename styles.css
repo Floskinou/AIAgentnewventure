@@ -78,6 +78,7 @@ img{max-width:100%}
 .chat-dots i:nth-child(2){background:#F7D9A0}
 .chat-dots i:nth-child(3){background:#B5DDB0}
 .chat-title{font-size:13.5px;font-weight:500;color:var(--ink);display:inline-flex;align-items:center;gap:8px}
+.chat-title img{width:17px;height:17px;display:block;flex:none;object-fit:contain}
 .chat-badge{margin-left:auto;font:500 11.5px var(--mono);color:var(--accent);background:var(--accent-soft);border:1px solid rgba(37,99,235,.18);padding:5px 10px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .chat-badge .brand-mark{width:12px;height:12px}
 .chat-body{padding:26px 26px 20px;display:flex;flex-direction:column;gap:13px;min-height:420px;background:linear-gradient(180deg,#fff,#FCFDFF)}
