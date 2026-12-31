@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=24">
+  <link rel="stylesheet" href="../styles.css?v=25">
   <script type="application/ld+json">{
     "@context":"https://schema.org",
     "@type":"Service",
@@ -108,11 +108,11 @@
     <section class="subs" id="abonnements" aria-labelledby="subs-title">
       <div class="container subs-inner">
         <div class="subs-copy">
-          <p class="eyebrow"><span class="status-dot"></span> Compatibilité abonnements</p>
-          <h2 id="subs-title">Fonctionne avec vos abonnements.<br><em>Claude Code, ChatGPT, Mistral.</em></h2>
+          <p class="eyebrow"><span class="status-dot"></span> Abonnements &amp; clés API</p>
+          <h2 id="subs-title">Fonctionne avec vos abonnements.<br><em>Claude Code, ChatGPT.</em></h2>
           <p class="subs-lead">Hermes Agent se branche sur les offres IA que votre équipe paie déjà — ou sur leurs clés API. Les accès restent les vôtres, stockés côté serveur.</p>
         </div>
-        <ul class="subs-logos" aria-label="Abonnements IA compatibles avec Hermes">
+        <ul class="subs-logos subs-logos-2" aria-label="Abonnements IA compatibles avec Hermes">
           <li class="sub-logo">
             <div class="sub-logo-head">
               <span class="sub-logo-mark"><img src="../assets/logos/claude.svg" alt="Logo Claude (Anthropic)" width="24" height="24"></span>
@@ -127,16 +127,16 @@
             </div>
             <p>Connexion OAuth avec votre compte ChatGPT ou Codex, sans clé API à copier.</p>
           </li>
+        </ul>
+        <p class="subs-api-label reveal">Ou avec vos clés API</p>
+        <ul class="subs-logos reveal" aria-label="Fournisseurs IA par clé API compatibles avec Hermes">
           <li class="sub-logo">
             <div class="sub-logo-head">
               <span class="sub-logo-mark"><img src="../assets/logos/mistral.svg" alt="Logo Mistral AI" width="24" height="24"></span>
-              <div><strong>Mistral AI</strong><small>MISTRAL · API</small></div>
+              <div><strong>Mistral AI</strong><small>MISTRAL · CLÉ API</small></div>
             </div>
-            <p>Via votre clé API Mistral et l’allowance API incluse dans les offres Pro, Max et Team.</p>
+            <p>Via votre clé API Mistral (MISTRAL_API_KEY) et l’allowance API incluse dans les offres Pro, Max et Team.</p>
           </li>
-        </ul>
-        <p class="subs-api-label reveal">Ou avec vos clés API</p>
-        <ul class="subs-logos subs-logos-2 reveal" aria-label="Fournisseurs IA par clé API compatibles avec Hermes">
           <li class="sub-logo">
             <div class="sub-logo-head">
               <span class="sub-logo-mark"><img src="../assets/logos/openrouter.svg" alt="Logo OpenRouter" width="24" height="24"></span>
@@ -154,7 +154,7 @@
         </ul>
       </div>
       <div class="container subs-note-wrap">
-        <p class="subs-note">Compatibilité vérifiée sur Hermes Agent : OAuth pour ChatGPT/Codex et Claude Code (Claude Max + crédits d’usage Anthropic requis) ; Mistral par clé API et son endpoint compatible OpenAI. Les quotas et conditions restent ceux de chaque fournisseur. Hermes reste multi-fournisseurs : Anthropic API, OpenAI API, OpenRouter, NVIDIA NIM, Google, DeepSeek, xAI, modèles locaux.</p>
+        <p class="subs-note">Compatibilité vérifiée sur Hermes Agent : OAuth pour ChatGPT/Codex et Claude Code (Claude Max + crédits d’usage Anthropic requis) ; Mistral, OpenRouter et NVIDIA NIM par clé API. Les quotas et conditions restent ceux de chaque fournisseur. Hermes reste multi-fournisseurs : Anthropic API, OpenAI API, Mistral API, OpenRouter, NVIDIA NIM, Google, DeepSeek, xAI, modèles locaux.</p>
       </div>
     </section>
 
