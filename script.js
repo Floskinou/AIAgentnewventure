@@ -125,3 +125,21 @@ if(stepsRoot){
   setStep(1);
   startAuto();
 }
+
+/* Vidéo (page agences) : lecteur YouTube chargé uniquement au clic */
+document.querySelectorAll('.video-facade').forEach(link=>{
+  link.addEventListener('click',event=>{
+    const id=link.dataset.youtube;
+    if(!id)return;
+    event.preventDefault();
+    const frame=document.createElement('iframe');
+    frame.className='video-embed';
+    frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+    frame.title=link.getAttribute('aria-label')||'Vidéo';
+    frame.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+    frame.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+    frame.setAttribute('allowfullscreen','');
+    link.replaceWith(frame);
+    frame.focus();
+  });
+});
