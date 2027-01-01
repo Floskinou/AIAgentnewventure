@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=27">
+  <link rel="stylesheet" href="../styles.css?v=28">
   <script type="application/ld+json">{
     "@context":"https://schema.org",
     "@type":"Service",
@@ -185,9 +185,90 @@
       </div>
     </section>
 
+    <section class="why section container" id="pourquoi-hermes" aria-labelledby="why-title">
+      <div class="section-heading reveal">
+        <div class="section-index"><span>02</span><p>Pourquoi Hermes</p></div>
+        <div>
+          <h2 id="why-title">Hermes ou un autre harnais.<br><em>Ce qui change vraiment.</em></h2>
+          <p>Un modèle ne fait pas tout : ce qui compte, c’est le harnais qui l’entoure — accès aux outils, déclencheurs, permissions, traces. Voici où Hermes se situe face aux autres approches.</p>
+        </div>
+      </div>
+      <div class="why-table-wrap reveal">
+        <table class="why-table">
+          <caption class="sr-only">Comparaison : chat grand public, automatisation no-code, scripts maison et Hermes Agent</caption>
+          <thead>
+            <tr>
+              <th scope="col">Ce qui compte</th>
+              <th scope="col">Chat grand public</th>
+              <th scope="col">Automatisation no-code</th>
+              <th scope="col">Scripts maison</th>
+              <th scope="col" class="why-us">Hermes Agent</th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <th scope="row">Où l’agent tourne</th>
+            <td data-label="Chat grand public">Dans un onglet, quand vous l’ouvrez</td>
+            <td data-label="Automatisation no-code">Dans le cloud de la plateforme</td>
+            <td data-label="Scripts maison">Sur un serveur que vous maintenez</td>
+            <td class="why-us" data-label="Hermes Agent">24/7 sur votre VPS, ou sur celui qu’AutopilAds gère</td>
+          </tr>
+          <tr>
+            <th scope="row">Accès à vos outils</th>
+            <td data-label="Chat grand public">Copier-coller du contexte, à la main</td>
+            <td data-label="Automatisation no-code">Les connecteurs du catalogue</td>
+            <td data-label="Scripts maison">Ce que vous avez développé</td>
+            <td class="why-us" data-label="Hermes Agent">MCP configurés et testés : Google Ads, Meta Ads, GTM, GA4, GSC, Workspace, CRM</td>
+          </tr>
+          <tr>
+            <th scope="row">Ce qui déclenche l’action</th>
+            <td data-label="Chat grand public">Vous ouvrez la page et posez la question</td>
+            <td data-label="Automatisation no-code">Les événements prévus par la plateforme</td>
+            <td data-label="Scripts maison">Vos scripts et vos plannings</td>
+            <td class="why-us" data-label="Hermes Agent">Un événement, un message, un e-mail, une planification</td>
+          </tr>
+          <tr>
+            <th scope="row">Permissions</th>
+            <td data-label="Chat grand public">Aucun accès direct à vos comptes</td>
+            <td data-label="Automatisation no-code">Par scénario, rarement action par action</td>
+            <td data-label="Scripts maison">À coder et à maintenir soi-même</td>
+            <td class="why-us" data-label="Hermes Agent">Lecture seule par défaut ; écriture outil par outil et action par action</td>
+          </tr>
+          <tr>
+            <th scope="row">Traçabilité</th>
+            <td data-label="Chat grand public">Historique de conversation</td>
+            <td data-label="Automatisation no-code">Journal de la plateforme, souvent limité</td>
+            <td data-label="Scripts maison">Vos logs, s’ils existent</td>
+            <td class="why-us" data-label="Hermes Agent">Journal d’audit : lu, préparé, envoyé, refusé, en attente</td>
+          </tr>
+          <tr>
+            <th scope="row">Ce que ça coûte</th>
+            <td data-label="Chat grand public">Un abonnement par utilisateur</td>
+            <td data-label="Automatisation no-code">Abonnement + facturation à l’usage</td>
+            <td data-label="Scripts maison">Serveur + développement + maintenance</td>
+            <td class="why-us" data-label="Hermes Agent">Pas de licence à la tâche : votre modèle + le serveur</td>
+          </tr>
+          <tr>
+            <th scope="row">Propriété et sortie</th>
+            <td data-label="Chat grand public">Compte et historique chez l’éditeur</td>
+            <td data-label="Automatisation no-code">Configurations chez la plateforme</td>
+            <td data-label="Scripts maison">À vous</td>
+            <td class="why-us" data-label="Hermes Agent">Open source : installation, configurations, skills et documentation restent à vous</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="included-grid why-benefits">
+        <article class="included-card reveal"><span>01</span><h3>Vous restez propriétaire</h3><p>Hermes est open source (Nous Research). L’installation, les configurations, les skills et la documentation sont à vous : pas de compte à louer, pas de sortie forcée.</p></article>
+        <article class="included-card reveal"><span>02</span><h3>Vos accès restent côté serveur</h3><p>Clés, secrets et données restent sur votre VPS — ou sur celui qu’AutopilAds gère pour vous. Permissions par outil, journal d’audit et kill switch par agent.</p></article>
+        <article class="included-card reveal"><span>03</span><h3>Un harnais, tous vos modèles</h3><p>Vous gardez le choix du modèle : abonnement Claude Code ou ChatGPT en OAuth, clés API Mistral, OpenRouter, NVIDIA NIM ou modèles locaux. Pas de dépendance à un seul fournisseur.</p></article>
+      </div>
+      <p class="why-note reveal"><strong>Et quand un chat suffit ?</strong> Pour une question ponctuelle ou une analyse one-shot, une interface de chat reste le plus simple. Hermes prend le relais quand la tâche se répète, touche plusieurs outils et doit tourner sans qu’on y pense — avec des règles écrites et une validation humaine là où le risque l’exige.</p>
+    </section>
+
     <section class="mcp section" id="mcp" aria-labelledby="mcp-title">
       <div class="container">
-        <div class="section-heading reveal"><div class="section-index light"><span>02</span><p>La stack MCP</p></div><div><h2 id="mcp-title">Vos outils, déjà branchés.<br><em>Vos règles avant tout.</em></h2><p>Chaque MCP est configuré, limité et testé sur vos comptes réels. Vous choisissez ce que l’agent peut lire, préparer et — seulement si vous l’autorisez — modifier.</p></div></div>
+        <div class="section-heading reveal"><div class="section-index light"><span>03</span><p>La stack MCP</p></div><div><h2 id="mcp-title">Vos outils, déjà branchés.<br><em>Vos règles avant tout.</em></h2><p>Chaque MCP est configuré, limité et testé sur vos comptes réels. Vous choisissez ce que l’agent peut lire, préparer et — seulement si vous l’autorisez — modifier.</p></div></div>
         <div class="mcp-grid">
           <article class="mcp-card reveal"><div class="mcp-top"><span>MCP 01</span><b>SEA</b></div><h3>Google Ads</h3><p>Comptes, campagnes, budgets, enchères, requêtes, annonces, conversions et brouillons.</p><small>Lecture · préparation · écriture sur validation</small></article>
           <article class="mcp-card reveal"><div class="mcp-top"><span>MCP 02</span><b>SOCIAL</b></div><h3>Meta Ads</h3><p>Campagnes, ensembles, publicités, insights, audiences, créas et prévisualisations.</p><small>Lecture · préparation · écriture sur validation</small></article>
@@ -203,7 +284,7 @@
     </section>
 
     <section class="fields section container" aria-labelledby="fields-title">
-      <div class="section-heading reveal"><div class="section-index"><span>03</span><p>Trois terrains</p></div><div><h2 id="fields-title">Un travail répétitif.<br><em>Des outils déjà là.</em></h2><p>On choisit un terrain, on pose ce que l’agent a le droit de faire, puis on le laisse avancer. Le même montage sert aux agences et aux annonceurs.</p></div></div>
+      <div class="section-heading reveal"><div class="section-index"><span>04</span><p>Trois terrains</p></div><div><h2 id="fields-title">Un travail répétitif.<br><em>Des outils déjà là.</em></h2><p>On choisit un terrain, on pose ce que l’agent a le droit de faire, puis on le laisse avancer. Le même montage sert aux agences et aux annonceurs.</p></div></div>
       <div class="path-grid path-grid-3">
         <article class="path-card reveal">
           <div class="path-top"><span>01 / AGENCE</span><b>PRODUCTION</b></div>
@@ -228,7 +309,7 @@
 
     <section class="guardrails section" aria-labelledby="guardrails-title">
       <div class="container">
-        <div class="section-heading reveal"><div class="section-index light"><span>04</span><p>Trois conditions avant qu’il agisse</p></div><div><h2 id="guardrails-title">Le périmètre d’abord.<br><em>L’autonomie ensuite.</em></h2><p>Le même cadre que pour nos agents d’acquisition : des limites écrites, une validation humaine là où l’enjeu le justifie, et des traces consultables.</p></div></div>
+        <div class="section-heading reveal"><div class="section-index light"><span>05</span><p>Trois conditions avant qu’il agisse</p></div><div><h2 id="guardrails-title">Le périmètre d’abord.<br><em>L’autonomie ensuite.</em></h2><p>Le même cadre que pour nos agents d’acquisition : des limites écrites, une validation humaine là où l’enjeu le justifie, et des traces consultables.</p></div></div>
         <div class="guardrail-grid">
           <article class="guardrail-card reveal"><span>01</span><h3>Périmètre</h3><p>Les actions autorisées, les actions interdites, les canaux, les volumes et le moment où l’agent s’arrête. Écrit noir sur blanc avant la mise en route.</p></article>
           <article class="guardrail-card reveal"><span>02</span><h3>Validation humaine</h3><p>Budget, campagne, publication, envoi client : l’agent prépare, un humain valide. L’écriture directe n’est activée qu’après recette et sur décision explicite.</p></article>
@@ -239,7 +320,7 @@
 
     <section class="method section" id="deroulement" aria-labelledby="method-title">
       <div class="container">
-        <div class="section-heading reveal"><div class="section-index"><span>05</span><p>Déroulement</p></div><div><h2 id="method-title">Du cadrage à la mise en production.<br><em>Cinq jours ouvrés.</em></h2><p>Vous fournissez les accès ; nous installons, connectons, testons et documentons. Chaque étape a un livrable vérifiable.</p></div></div>
+        <div class="section-heading reveal"><div class="section-index"><span>06</span><p>Déroulement</p></div><div><h2 id="method-title">Du cadrage à la mise en production.<br><em>Cinq jours ouvrés.</em></h2><p>Vous fournissez les accès ; nous installons, connectons, testons et documentons. Chaque étape a un livrable vérifiable.</p></div></div>
         <ol class="method-steps">
           <li class="reveal"><span>01</span><div><h3>Cadrage Hermes</h3><p>On vérifie si Hermes est le bon outil, quels MCP brancher, où placer la validation humaine et avec quels quotas.</p></div><strong>30 minutes</strong></li>
           <li class="reveal"><span>02</span><div><h3>Installation</h3><p>Serveur, Hermes Agent, profil dédié, secrets côté serveur, sauvegardes et connexion à votre messagerie.</p></div><strong>Jour 1–2</strong></li>
@@ -251,7 +332,7 @@
     </section>
 
     <section class="offer section container" id="offre" aria-labelledby="offer-title">
-      <div class="section-heading reveal"><div class="section-index"><span>06</span><p>L’offre Hermes</p></div><div><h2 id="offer-title">Une seule offre.<br><em>Hermes inclus dans le déploiement.</em></h2><p>Le package Hermes n’est plus vendu à part : il fait partie du déploiement, avec les agents et l’exploitation mensuelle.</p></div></div>
+      <div class="section-heading reveal"><div class="section-index"><span>07</span><p>L’offre Hermes</p></div><div><h2 id="offer-title">Une seule offre.<br><em>Hermes inclus dans le déploiement.</em></h2><p>Le package Hermes n’est plus vendu à part : il fait partie du déploiement, avec les agents et l’exploitation mensuelle.</p></div></div>
       <div class="offer-table reveal">
         <div class="offer-row offer-head"><span>Étape</span><span>Livrable</span><span>Cadre indicatif</span></div>
         <div class="offer-row"><div><small>01</small><h3>Cadrage Hermes</h3></div><p>30 minutes pour vérifier le bon outil, les MCP à brancher, les règles de validation et le budget.</p><strong>Gratuit</strong></div>
@@ -264,7 +345,7 @@
 
     <section class="security section" aria-labelledby="security-title">
       <div class="container security-layout">
-        <div class="security-copy reveal"><div class="section-index light"><span>07</span><p>Vos garde-fous</p></div><h2 id="security-title">Vos clés restent<br><em>les vôtres.</em></h2><p>Hermes est open source et tourne sur votre VPS ou sur celui d’AutopilAds. Chaque MCP est limité par des permissions explicites, chaque action est journalisée, et vous pouvez tout arrêter en un geste.</p><a class="button button-light" href="https://calendly.com/escaleads/30min" target="_blank" rel="noopener">Cadrer mon installation <span aria-hidden="true">↗</span></a></div>
+        <div class="security-copy reveal"><div class="section-index light"><span>08</span><p>Vos garde-fous</p></div><h2 id="security-title">Vos clés restent<br><em>les vôtres.</em></h2><p>Hermes est open source et tourne sur votre VPS ou sur celui d’AutopilAds. Chaque MCP est limité par des permissions explicites, chaque action est journalisée, et vous pouvez tout arrêter en un geste.</p><a class="button button-light" href="https://calendly.com/escaleads/30min" target="_blank" rel="noopener">Cadrer mon installation <span aria-hidden="true">↗</span></a></div>
         <div class="security-stack reveal">
           <div><span>01</span><h3>Clés côté serveur</h3><p>Aucune clé dans le navigateur ou dans un fichier partagé. Secrets stockés côté serveur, révocables et limités au service.</p></div>
           <div><span>02</span><h3>Permissions par outil</h3><p>Lecture seule par défaut ; écriture activée outil par outil et action par action, avec listes d’actions autorisées.</p></div>
@@ -275,7 +356,7 @@
     </section>
 
     <section class="faq section container" aria-labelledby="faq-title">
-      <div class="section-heading reveal"><div class="section-index"><span>08</span><p>Questions Hermes</p></div><div><h2 id="faq-title">Avant de brancher un agent.</h2></div></div>
+      <div class="section-heading reveal"><div class="section-index"><span>09</span><p>Questions Hermes</p></div><div><h2 id="faq-title">Avant de brancher un agent.</h2></div></div>
       <div class="faq-list reveal">
         <details><summary>Hermes, c’est quoi exactement ?<span>+</span></summary><p>Hermes Agent est un agent IA open source développé par Nous Research. Il tourne sur un serveur qui reste allumé, reçoit des événements (mail, formulaire, message), lit le contexte dans vos outils via des MCP, prépare l’action et demande une validation dès que le risque l’exige.</p></details>
         <details><summary>Quels MCP pouvez-vous configurer ?<span>+</span></summary><p>Google Ads, Meta Ads, Google Tag Manager, Google Analytics 4, Search Console, Google Workspace (Gmail, Drive, Docs, Sheets, Calendar), un CRM (HubSpot, Notion, Airtable, Pipedrive) et un MCP navigateur pour la veille et les vérifications de pages. Un outil absent est intégré sur devis via son API ou un connecteur sur mesure.</p></details>
