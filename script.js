@@ -143,3 +143,38 @@ document.querySelectorAll('.video-facade').forEach(link=>{
     frame.focus();
   });
 });
+
+/* Mesure GA4 (envoyée uniquement après consentement analytique) */
+const track=(name,params)=>{
+  try{
+    if(window.gtag && window['ga-disable-G-4SFKBZC02Z']!==true && window.AutopilConsent && window.AutopilConsent.get && (window.AutopilConsent.get()||{}).analytics){
+      window.gtag('event',name,params||{});
+    }
+  }catch(e){}
+};
+
+/* Clics de conversion : Calendly, téléphone, calculateur, formulaire */
+document.addEventListener('click',event=>{
+  const target=event.target&&event.target.closest?event.target:null;
+  if(!target)return;
+  const cal=target.closest('a[href*="calendly.com"]');
+  if(cal){
+    let content='';
+    try{content=new URL(cal.href).searchParams.get('utm_content')||'';}catch(e){}
+    track('click_calendly',{link_location:content||location.pathname,page_path:location.pathname});
+    return;
+  }
+  const tel=target.closest('a[href^="tel:"]');
+  if(tel)track('click_phone',{page_path:location.pathname});
+});
+document.querySelectorAll('[data-calc]').forEach(shell=>{
+  let sent=false;
+  shell.addEventListener('input',()=>{
+    if(sent)return;
+    sent=true;
+    track('calculator_use',{calc_type:shell.dataset.calc||'',page_path:location.pathname});
+  });
+});
+if(location.pathname.indexOf('/contact/merci')===0){
+  track('generate_lead',{form_name:'contact',page_path:'/contact/'});
+}

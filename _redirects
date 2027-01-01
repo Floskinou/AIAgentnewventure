@@ -1,0 +1,9 @@
+/index.html / 301!
+/agences/index.html /agences/ 301!
+/annonceurs/index.html /annonceurs/ 301!
+/hermes/index.html /hermes/ 301!
+/contact/index.html /contact/ 301!
+/contact/merci/index.html /contact/merci/ 301!
+/mentions-legales/index.html /mentions-legales/ 301!
+/politique-de-confidentialite/index.html /politique-de-confidentialite/ 301!
+https://escaleai.netlify.app/* https://autopilads.com/:splat 301!
