@@ -7,7 +7,7 @@ Site vitrine statique d’**AutopilAds**, une offre d’agents IA pour l’acqui
 - `/` — hub bi-audience : écran d’entrée « agence ou annonceur » (redirection vers le bon parcours, choix mémorisé, échappatoire « explorer »), trois parcours, les agents, le modèle de validation, les offres ;
 - `/agences/` — landing agence : capacité de production, multi-comptes, validation par les consultants, calculateur d’économies (temps libéré, ETP, net après abonnement) ;
 - `/annonceurs/` — landing annonceur : internaliser Google Ads et Social Ads sans dépendre d’une agence, calculateur d’économies (honoraires repris + temps interne, hors gain de performance) ;
-- `/hermes/` — Package Hermes : Hermes Agent installé sur votre infrastructure avec tous les MCP configurés (Google Ads, Meta Ads, GTM, GA4, GSC, Google Workspace, CRM, navigateur), inclus dans le déploiement.
+- `/hermes/` — Package Hermes : présentation du produit et des intégrations candidates ; compatibilité, périmètre, coûts et conditions à confirmer selon le projet et les fournisseurs.
 
 ## Offre fusionnée (v9)
 
